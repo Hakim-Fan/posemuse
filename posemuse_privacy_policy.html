@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="Privacy Policy for PoseMuse (姿颜社) application.">
+    <title>Privacy Policy - PoseMuse</title>
+    <style>
+        :root {
+            --bg-color: #f6f5fa;
+            --card-bg: #ffffff;
+            --text-primary: #181620;
+            --text-secondary: #4c4860;
+            --border-color: #e6e3f0;
+            --divider-color: #d6d1e6;
+            --header-gradient: linear-gradient(135deg, #120c1f 0%, #2a1448 52%, #5b1854 100%);
+            --header-text: #f5f4f8;
+            --badge-bg: linear-gradient(135deg, #7e22ce 0%, #db2777 100%);
+            --badge-text: #ffffff;
+            --list-marker: #9333ea;
+            --shadow: 0 8px 28px rgba(17, 16, 21, 0.08);
+            --footer-text: #757188;
+            --code-bg: #f0edf8;
+            --code-text: #2e1065;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-color: #07070a;
+                --card-bg: #111015;
+                --text-primary: #f5f4f8;
+                --text-secondary: #b7b3c7;
+                --border-color: rgba(255, 255, 255, 0.10);
+                --divider-color: rgba(255, 255, 255, 0.14);
+                --header-gradient: linear-gradient(135deg, #120c1f 0%, #281444 55%, #521449 100%);
+                --header-text: #f5f4f8;
+                --badge-bg: linear-gradient(135deg, #7e22ce 0%, #db2777 100%);
+                --badge-text: #ffffff;
+                --list-marker: #c084fc;
+                --shadow: 0 12px 36px rgba(0, 0, 0, 0.52);
+                --footer-text: #757188;
+                --code-bg: #181620;
+                --code-text: #e9d5ff;
+            }
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.8;
+            padding: 0;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .header {
+            background: var(--header-gradient);
+            color: var(--header-text);
+            padding: 50px 40px;
+            border-radius: 16px 16px 0 0;
+            border: 1px solid var(--border-color);
+            border-bottom: none;
+            text-align: center;
+            position: relative;
+            box-shadow: var(--shadow);
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+            font-weight: 700;
+        }
+
+        .header h2 {
+            font-size: 19px;
+            font-weight: 500;
+            opacity: 0.92;
+            margin-bottom: 20px;
+        }
+
+        .header .dates {
+            font-size: 14px;
+            opacity: 0.82;
+            line-height: 1.6;
+        }
+
+        .lang-toggle {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.14);
+            border: 1px solid rgba(255, 255, 255, 0.32);
+            color: #fff;
+            padding: 6px 16px;
+            border-radius: 999px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            font-weight: 500;
+            letter-spacing: 0.4px;
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .lang-toggle:hover {
+            background: rgba(255, 255, 255, 0.24);
+            border-color: rgba(255, 255, 255, 0.65);
+            transform: translateY(-1px);
+        }
+
+        .content-box {
+            background: var(--card-bg);
+            border-radius: 0 0 16px 16px;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow);
+            padding: 44px;
+            transition: background-color 0.3s ease;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section:last-child {
+            margin-bottom: 0;
+        }
+
+        .section h3 {
+            font-size: 18px;
+            color: var(--text-primary);
+            margin-bottom: 14px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section h3 .num {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+
+        .section p,
+        .section li {
+            font-size: 15px;
+            color: var(--text-secondary);
+            margin-bottom: 10px;
+        }
+
+        .section ul {
+            padding-left: 22px;
+            margin-top: 8px;
+        }
+
+        .section ul li {
+            margin-bottom: 8px;
+        }
+
+        .section ul li::marker {
+            color: var(--list-marker);
+        }
+
+        .divider {
+            border: none;
+            border-top: 1px dashed var(--divider-color);
+            margin: 35px 0;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 25px;
+            border-top: 1px solid var(--border-color);
+            font-size: 13px;
+            color: var(--footer-text);
+            line-height: 1.8;
+        }
+
+        .footer a {
+            color: inherit;
+            text-decoration: underline;
+        }
+
+        body.lang-zh .lang-en-content {
+            display: none !important;
+        }
+
+        body.lang-en .lang-zh-content {
+            display: none !important;
+        }
+
+        body:not(.lang-zh):not(.lang-en) .lang-zh-content {
+            display: none;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 16px 12px;
+            }
+
+            .header {
+                padding: 36px 18px 28px;
+            }
+
+            .header h1 {
+                font-size: 22px;
+            }
+
+            .header h2 {
+                font-size: 16px;
+            }
+
+            .content-box {
+                padding: 24px 18px;
+            }
+
+            .section h3 {
+                font-size: 16px;
+            }
+
+            .lang-toggle {
+                top: 14px;
+                right: 14px;
+                padding: 4px 12px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body class="lang-en">
+    <div class="container">
+        <div class="header">
+            <button class="lang-toggle" id="langToggle" onclick="toggleLanguage()">中文</button>
+            <div class="lang-en-content">
+                <h1>Privacy Policy</h1>
+                <h2>PoseMuse (姿颜社)</h2>
+                <div class="dates">
+                    Effective Date: December 13, 2026<br>
+                    Last Updated: December 13, 2026
+                </div>
+            </div>
+            <div class="lang-zh-content">
+                <h1>隐私协议</h1>
+                <h2>姿颜社 (PoseMuse)</h2>
+                <div class="dates">
+                    生效日期：2026年12月13日<br>
+                    最近更新日期：2026年12月13日
+                </div>
+            </div>
+        </div>
+
+        <div class="content-box">
+
+            <!-- Introduction -->
+            <div class="section">
+                <div class="lang-en-content">
+                    <div class="bilingual-block">
+                        <h3><span class="num">I</span>Introduction</h3>
+                        <p><b>PoseMuse (姿颜社)</b> (hereinafter referred to as "the App", developed and maintained by the
+                            PoseMuse Team) is an offline-first mobile character reference library and AI character
+                            synthesis studio. Our core engineering principle is <b>zero data collection: we do not
+                                collect, store, track, or transmit any of your personal data, API credentials, or
+                                creative works to any of our servers or unconfigured third-party platforms</b>. This
+                            Privacy Policy outlines the data handling rules, security boundaries, and user rights of the
+                            App. Please read this document thoroughly before using the App. By downloading, accessing,
+                            or using the App, you acknowledge and agree to the terms described herein.</p>
+                    </div>
+                </div>
+                <div class="lang-zh-content">
+                    <div class="bilingual-block">
+                        <h3><span class="num">引</span>引言</h3>
+                        <p><b>姿颜社 (PoseMuse)</b>（以下简称“本应用”，由 PoseMuse 团队开发与维护）是一款纯本地运行的角色参考图库与 AI
+                            角色合成工作台。我们的核心产品设计原则为<b>零数据收集：绝不收集、不追踪、不存储、不上传任何用户的个人数据、API 凭据或创作作品至我们自建的服务器或未经授权的第三方平台</b>。本隐私协议旨在向您明确本应用的数据处理边界、安全机制及用户权利。在下载、访问或使用本应用前，请您仔细阅读本协议全部内容；您的使用行为即视为完全知悉并同意本协议各条款。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="divider">
+
+            <!-- 1. Personal Information Collection -->
+            <div class="section">
+                <div class="lang-en-content">
+                    <div class="bilingual-block">
+                        <h3><span class="num">1</span>Zero Personal Information Collection</h3>
+                        <p>The App requires no account registration and <b>does not collect, track, or harvest any
+                                personal information</b>, specifically including:</p>
+                        <ul>
+                            <li><b>No Identity Information</b>: We do not collect names, phone numbers, email addresses,
+                                national IDs, or social accounts;</li>
+                            <li><b>No Hardware Identifiers</b>: We do not collect device serial numbers, IMEI, MAC
+                                addresses, IDFA/GAID, or operating system fingerprinting data;</li>
+                            <li><b>No Behavioral Analytics</b>: We do not track browsing paths, gallery searches,
+                                prompt histories, or geo-location;</li>
+                            <li><b>No Tracking SDKs</b>: We do not integrate third-party advertising, commercial
+                                tracking, behavioral analytics, or user profiling SDKs.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="lang-zh-content">
+                    <div class="bilingual-block">
+                        <h3><span class="num">一</span>零个人信息收集承诺</h3>
+                        <p>本应用无需注册登录，且<b>不收集、不追踪、不索取任何形式的个人隐私信息</b>，具体包括：</p>
+                        <ul>
+                            <li><b>无身份凭证收集</b>：不收集姓名、手机号码、电子邮箱、身份证号或任何第三方社交账号信息；</li>
+                            <li><b>无设备指纹采集</b>：不采集设备序列号、IMEI、MAC 地址、广告标识符（IDFA/GAID）或系统硬件指纹；</li>
+                            <li><b>无行为日志埋点</b>：不监控图库浏览轨迹、搜索历史、提示词内容、生图偏好或地理位置；</li>
+                            <li><b>无第三方追踪 SDK</b>：不嵌入任何第三方商业广告 SDK、行为统计分析或用户画像构建工具。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="divider">
+
+            <!-- 2. Local Data Storage & Security -->
+            <div class="section">
+                <div class="lang-en-content">
+                    <div class="bilingual-block">
+                        <h3><span class="num">2</span>Local Data Storage & Security Protection</h3>
+                        <p>All creative data, settings, and credentials created or imported within the App reside
+                            exclusively on your local device. We have neither the technical capability nor the right to
+                            access, inspect, modify, or exfiltrate your local data:</p>
+                        <ul>
+                            <li><b>Local Reference & Creative Works</b>: Bundled character reference assets, your
+                                favorites, recipe drafts, custom reference photos imported from your album or camera,
+                                generated artworks, and version lineage trees stored in your local database and app
+                                sandbox;</li>
+                            <li><b>AI Provider Configurations</b>: Third-party provider base URLs, selected or custom
+                                model IDs, generation parameters, and your private API keys;</li>
+                            <li><b>App Preferences</b>: Safe Mode (SFW) state, 18+ privacy blur preferences, theme
+                                mode, language selection, and local search history.</li>
+                        </ul>
+                        <p><b>Hardware-Backed Credential Storage</b>: Sensitive API keys are stored separately from
+                            general preferences inside the local sandbox using platform-level secure storage primitives
+                            (Apple Keychain on iOS and EncryptedSharedPreferences / Android KeyStore on Android).</p>
+                        <p><b>Data Erasure</b>: You retain full sovereignty over your data. You may clear temporary
+                            caches or permanently erase all generated works and version trees at any time via in-app
+                            "Profile → System Settings", or uninstall the App to remove all local sandbox data.</p>
+                    </div>
+                </div>
+                <div class="lang-zh-content">
+                    <div class="bilingual-block">
+                        <h3><span class="num">二</span>本地数据存储与安全保护</h3>
+                        <p>您在使用本应用过程中产生、导入或配置的所有数据均仅留存在您的本地设备中。我们既无技术途径、亦无权读取、审查、修改或转储您的任何数据：</p>
+                        <ul>
+                            <li><b>本地图库与创作数据</b>：内置静态参考图库、本地收藏记录、三合一配方草稿、您从相册或相机导入的自定义参考图、生成的角色作品及版本演进树数据库；</li>
+                            <li><b>AI 服务商配置</b>：您自行填写的接口 Base URL、模型 ID、生成参数及私有 API Key；</li>
+                            <li><b>应用偏好设置</b>：安全模式（SFW）开关、18+ 隐私遮罩设置、界面语言、主题模式与本地最近搜索词。</li>
+                        </ul>
+                        <p><b>系统级凭据加密保障</b>：对于私有 API Key 等敏感凭据，本应用采用系统级安全存储设施（如 iOS Keychain、Android KeyStore /
+                            EncryptedSharedPreferences）在本地应用沙箱内加密保存，不与普通偏好混存，杜绝明文外泄风险。</p>
+                        <p><b>数据自主销毁</b>：您对自身数据享有完全的自主权。您可随时在应用内进入「我的 → 系统设置」清理临时缓存或清空全部生成作品与版本树，亦可通过卸载本应用永久抹除全部本地数据。</p>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="divider">
+
+            <!-- 3. Special Notice on AI Features -->
+            <div class="section">
+                <div class="lang-en-content">
+                    <div class="bilingual-block">
+                        <h3><span class="num">3</span>Third-Party AI Generation Services & Data Sharing (BYOK)</h3>
+                        <ul>
+                            <li><b>Bring Your Own Key (BYOK) Architecture</b>: The AI character synthesis features in the
+                                App operate strictly as a client-side tool. You independently configure your own API
+                                credentials for supported providers (such as Google Gemini, OpenAI GPT Image, Alibaba
+                                Cloud Qwen, Volcengine Doubao, or compatible custom endpoints). We do not sell AI
+                                compute or charge proxy fees;</li>
+                            <li><b>Disclosed Data Sent & Explicit Purposes</b>: Only when you actively tap to generate an
+                                image does the App transmit the minimum payload necessary to fulfill that request:
+                                <ul>
+                                    <li><b>Selected Reference Images</b>: The Portrait, Costume, Pose, and optional extra
+                                        reference images (or stitched collage sheet when enabled) you selected;</li>
+                                    <li><b>Prompts & Generation Parameters</b>: Your assembled or edited prompt text,
+                                        style preset, aspect ratio, quality, and provider-specific options.</li>
+                                </ul>
+                                <i>Such data is transmitted solely to synthesize your requested character artwork within
+                                    that generation task.</i>
+                            </li>
+                            <li><b>Direct End-to-End Transmission</b>: All generation payloads are dispatched <b>directly
+                                    from your device to the third-party AI endpoint you configured over HTTPS</b>
+                                (or local network when testing a self-hosted endpoint). No traffic passes through any
+                                server operated by us;</li>
+                            <li><b>Third-Party Terms & Protections</b>: When interacting with external AI providers, your
+                                requests are governed by the respective provider's API privacy and enterprise data
+                                policies. We encourage you to review your chosen provider's data retention terms and
+                                avoid uploading confidential or unauthorized personal portraits.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="lang-zh-content">
+                    <div class="bilingual-block">
+                        <h3><span class="num">三</span>第三方 AI 图像生成服务与数据共享说明（BYOK）</h3>
+                        <ul>
+                            <li><b>用户自主配置（BYOK）架构</b>：本应用内置的 AI 角色合成功能仅作为纯客户端调用入口。您需要自行取得并配置第三方 AI 服务商的 API
+                                凭据（支持 Google Gemini、OpenAI GPT Image、阿里云百炼 Qwen、火山方舟 Doubao 及兼容自定义接口）。我们不提供或转售 AI
+                                算力服务，亦不就调用过程收取任何中转费用；</li>
+                            <li><b>明示传输的数据内容与具体用途</b>：仅当您主动发起生成任务时，本应用才会发送完成该次图像合成所必需的最小数据项：
+                                <ul>
+                                    <li><b>所选参考图像</b>：您在当前配方中选取的人像、服装、姿势及可选附加参考图（或您开启的拼图参考卡）；</li>
+                                    <li><b>提示词与生成参数</b>：自动组装或您手动编辑的 Prompt 文本、画风预设、画幅比例、清晰度及对应模型参数。</li>
+                                </ul>
+                                <i>上述数据仅用于即时响应您的当次图像生成请求，绝不作其他用途。</i>
+                            </li>
+                            <li><b>端到端直接通信</b>：您的生成请求与参考素材均由您的本地设备<b>通过 HTTPS 直接发往您所指定的第三方 AI 服务商接口</b>（或本地调试地址），绝不经过我们的任何中继服务器，我们亦无法读取、留存或转发该数据；</li>
+                            <li><b>第三方隐私条款提示</b>：通过 API 发送至外部服务商的数据将受该服务商自身 API 隐私条款保护。请在使用第三方服务前确认其数据留存与训练政策，并避免上传未经授权的他人真实肖像或涉密图像。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="divider">
+
+            <!-- 4. System Permissions -->
+            <div class="section">
+                <div class="lang-en-content">
+                    <div class="bilingual-block">
+                        <h3><span class="num">4</span>System Permissions</h3>
+                        <p>The App requests only the minimal operating system permissions strictly required for local
+                            creation and user-initiated AI requests:</p>
+                        <ul>
+                            <li><b>Network Access Permission</b>: Used exclusively to send direct requests to the AI
+                                image endpoints you configure and to load external reference image URLs you explicitly
+                                enter. Never used for background tracking or telemetry;</li>
+                            <li><b>Photo Library Read & Save Permissions</b>: Used only when you choose local reference
+                                images from your album or save generated artworks and reference collage sheets to your
+                                system photo library;</li>
+                            <li><b>Camera Permission</b>: Used only when you actively tap "Take a Photo" inside the
+                                studio or slot picker to capture a reference image.</li>
+                        </ul>
+                        <p>You can grant or revoke these permissions anytime in your system settings. Revoking camera or
+                            photo permissions will not prevent browsing the built-in offline reference library.</p>
+                    </div>
+                </div>
+                <div class="lang-zh-content">
+                    <div class="bilingual-block">
+                        <h3><span class="num">四</span>系统权限调用说明</h3>
+                        <p>本应用遵循最小必要原则，仅在您主动触发对应功能时申请实现所必需的系统权限：</p>
+                        <ul>
+                            <li><b>网络访问权限（Network Permission）</b>：仅用于向您自主配置的 AI 生图服务商发起直接请求，以及加载您主动输入的外部参考图链接。绝不用于静默上传或后台数据统计；</li>
+                            <li><b>相册读取与保存权限（Photo Library）</b>：仅在您选择从相册导入参考图，或主动将生成作品、三合一参考拼图保存至系统相册时调用；</li>
+                            <li><b>相机权限（Camera）</b>：仅在您主动点击「拍摄参考照片」以采集本地参考素材时调用。</li>
+                        </ul>
+                        <p>您可随时在系统「设置」中查看或撤回上述权限。关闭相机或网络权限后，您仍可离线浏览本地内置参考图库与管理本地已保存的作品。</p>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="divider">
+
+            <!-- 5. Acceptable Use, Likeness Rights & Built-in Assets -->
+            <div class="section">
+                <div class="lang-en-content">
+                    <div class="bilingual-block">
+                        <h3><span class="num">5</span>User Responsibilities, Likeness Rights & Asset Licenses</h3>
+                        <ul>
+                            <li><b>Lawful & Authorized Creation</b>: This App is intended strictly for personal study
+                                and lawful artistic creation. You must not use the App to generate, distribute, or
+                                facilitate illegal, obscene, violent, or infringing content, and you must not upload
+                                real-person portraits without explicit authorization for face-swapping or deepfakes;</li>
+                            <li><b>Credential & Local Backup Autonomy</b>: Because the App operates completely offline
+                                without cloud sync, we do not store backups of your API keys or generated artworks. Please
+                                safeguard your device and back up important creations independently;</li>
+                            <li><b>Built-in Reference Library Licenses</b>: Bundled pose, costume, and portrait
+                                references originate from original creators including ギア (<code>@giaaibusi</code>,
+                                portraits under CC0 1.0), たき AI (<code>@taki_auto</code>) CharaDB (strictly
+                                prohibited for real-person, minor use, or raw image redistribution), and wquguru / Shisei
+                                (CC0). Packaging or reselling raw bundled assets for commercial redistribution is
+                                strictly prohibited.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="lang-zh-content">
+                    <div class="bilingual-block">
+                        <h3><span class="num">五</span>合规使用规范、肖像权与素材版权说明</h3>
+                        <ul>
+                            <li><b>合法创作与肖像权保护</b>：本应用仅供个人学习与合法艺术创作使用。严禁利用本工具制作或传播任何违法违规、暴力或侵害他人权益的内容；严禁未经他人明确授权上传真实人物照片进行换脸或深伪（Deepfake）合成，使用者对其生成与传播行为承担全部法律责任；</li>
+                            <li><b>凭据保管与本地备份</b>：鉴于本应用纯本地运行、无云端同步服务器，我们不维护您的 API Key 或作品云端备份。请妥善保管设备并自行做好重要作品与配置备份；</li>
+                            <li><b>内置图库版权边界</b>：内置姿势、服装与人像参考素材源自原作者 ギア（<code>@giaaibusi</code>，人像库遵循 CC0 1.0 协议）、たき AI（<code>@taki_auto</code>）CharaDB（禁止用于真人、未成年人用途及原图再分发）以及 wquguru / Shisei（CC0，仅作造型参考）。严禁将本图库原始图片打包转售或付费分发。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="divider">
+
+            <!-- 6. Protection of Minors & 18+ Safeguards -->
+            <div class="section">
+                <div class="lang-en-content">
+                    <div class="bilingual-block">
+                        <h3><span class="num">6</span>Protection of Minors & 18+ Content Safeguards</h3>
+                        <p>Some built-in reference categories include adult-oriented artistic 3D mannequin poses and
+                            lingerie/sensual outfit references. Accordingly, the App enables <b>Safe Mode (SFW)</b> by
+                            default to hide all 18+ categories and requires explicit age-gate confirmation before
+                            unlocking. Restricted items also display frosted privacy blur overlays unless explicitly
+                            configured otherwise. Individuals under the age of 18 are strictly prohibited from disabling
+                            Safe Mode or accessing 18+ categories.</p>
+                    </div>
+                </div>
+                <div class="lang-zh-content">
+                    <div class="bilingual-block">
+                        <h3><span class="num">六</span>未成年人保护与 18+ 内容分级门禁</h3>
+                        <p>本应用图库包含部分成人向艺术 3D 素体动作与内衣/性感穿搭参考分类。为此，本应用默认开启<b>「安全模式 (SFW)」</b>隐藏全部 18+
+                            内容，并在解锁前设置强制年龄确认与免责提示；解锁后受限卡片亦默认启用毛玻璃隐私遮罩。未满 18 周岁的未成年人严禁关闭安全模式或浏览上述敏感分类。</p>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="divider">
+
+            <!-- 7. Updates to This Agreement -->
+            <div class="section">
+                <div class="lang-en-content">
+                    <div class="bilingual-block">
+                        <h3><span class="num">7</span>Amendments to This Policy</h3>
+                        <p>We may update this Privacy Policy periodically to reflect App updates, feature enhancements,
+                            or regulatory requirements. Significant changes will be communicated via release notes, in-app
+                            notices, or this official support page. Continued use of the App after updates indicates your
+                            acceptance of the revised terms.</p>
+                    </div>
+                </div>
+                <div class="lang-zh-content">
+                    <div class="bilingual-block">
+                        <h3><span class="num">七</span>隐私协议的修订与通知</h3>
+                        <p>我们可能会根据法律法规演进、技术架构调整或应用版本迭代适时修订本协议。重大变更将通过版本更新日志、应用内提示或官方支持页面进行公布。若您继续使用本应用，即视为知悉并同意受修订后协议的约束；如您不同意修订后的条款，可随时停止使用并卸载本应用。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="divider">
+
+            <!-- 8. Contact Us -->
+            <div class="section">
+                <div class="lang-en-content">
+                    <div class="bilingual-block">
+                        <h3><span class="num">8</span>Contact & Community Support</h3>
+                        <p>If you have any questions, suggestions, or compliance inquiries concerning this Privacy
+                            Policy, please reach out via our community channels:</p>
+                        <ul>
+                            <li><b>Team</b>: PoseMuse Team</li>
+                            <li><b>GitHub Issues & Discussions</b>: <a
+                                    href="https://github.com/Hakim-Fan/posemuse/issues" target="_blank"
+                                    rel="noopener noreferrer"
+                                    style="color: inherit; text-decoration: underline;">github.com/Hakim-Fan/posemuse/issues</a>
+                            </li>
+                            <li><b>In-App Information</b>: "Profile → Guide & Disclaimer / System Settings"</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="lang-zh-content">
+                    <div class="bilingual-block">
+                        <h3><span class="num">八</span>联系我们与意见反馈</h3>
+                        <p>如果您对本隐私协议有任何疑问、建议或合规事宜咨询，可通过以下社区渠道与我们取得联系：</p>
+                        <ul>
+                            <li><b>开发团队</b>：PoseMuse 团队</li>
+                            <li><b>GitHub 反馈与讨论区</b>：<a href="https://github.com/Hakim-Fan/posemuse/issues"
+                                    target="_blank" rel="noopener noreferrer"
+                                    style="color: inherit; text-decoration: underline;">github.com/Hakim-Fan/posemuse/issues</a>
+                            </li>
+                            <li><b>应用内指引</b>：在应用内进入「我的 → 使用指南与免责声明 / 系统设置」</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer">
+                <div class="lang-en-content">
+                    <p><b>PoseMuse (姿颜社)</b> &copy; 2026. All rights reserved.</p>
+                </div>
+                <div class="lang-zh-content">
+                    <p><b>姿颜社 (PoseMuse)</b> &copy; 2026 保留所有权利。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /**
+         * 语言切换与自适应
+         * - 优先级 1: URL 参数 ?lang=zh 或 ?lang=en
+         * - 优先级 2: 浏览器/操作系统首选语言 navigator.language
+         * - 默认 fallback: 英文
+         */
+        function detectPreferredLanguage() {
+            var params = new URLSearchParams(window.location.search);
+            var langParam = params.get('lang');
+            if (langParam === 'zh' || langParam === 'en') {
+                return langParam;
+            }
+
+            var browserLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
+            if (browserLang.startsWith('zh')) {
+                return 'zh';
+            }
+            return 'en';
+        }
+
+        function setLanguage(lang) {
+            var isZh = (lang === 'zh');
+            document.body.className = isZh ? 'lang-zh' : 'lang-en';
+            document.documentElement.lang = isZh ? 'zh-CN' : 'en';
+            document.title = isZh ? '隐私协议 - 姿颜社 (PoseMuse)' : 'Privacy Policy - PoseMuse';
+
+            var btn = document.getElementById('langToggle');
+            if (btn) {
+                btn.textContent = isZh ? 'English' : '中文';
+            }
+
+            var newUrl = new URL(window.location.href);
+            if (isZh) {
+                newUrl.searchParams.set('lang', 'zh');
+            } else {
+                newUrl.searchParams.set('lang', 'en');
+            }
+            window.history.replaceState({}, '', newUrl.toString());
+        }
+
+        function toggleLanguage() {
+            var isCurrentlyZh = document.body.classList.contains('lang-zh');
+            setLanguage(isCurrentlyZh ? 'en' : 'zh');
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            var initialLang = detectPreferredLanguage();
+            setLanguage(initialLang);
+        });
+    </script>
+</body>
+
+</html>

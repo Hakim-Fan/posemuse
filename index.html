@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>PoseMuse (姿颜社) - 官方文档与支持</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+  <meta name="description" content="Official Support Center, Documentation, and Privacy Policy for PoseMuse (姿颜社).">
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var page = (params.get('page') || '').toLowerCase();
+      var hash = (window.location.hash || '').toLowerCase();
+      if (page === 'privacy' || params.get('privacy') === '1' || hash === '#privacy' || hash === '#/privacy') {
+        var lang = params.get('lang');
+        var target = 'posemuse_privacy_policy.html' + (lang ? '?lang=' + encodeURIComponent(lang) : '');
+        window.location.replace(target);
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+  <style>
+    :root {
+      --theme-color: #7E22CE;
+    }
+
+    .pm-quick-nav {
+      position: fixed;
+      top: 14px;
+      right: 18px;
+      z-index: 999;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(17, 16, 21, 0.86);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+      font-size: 13px;
+      line-height: 1.2;
+    }
+
+    .pm-quick-nav a {
+      color: #f5f4f8;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 2px 6px;
+      border-radius: 999px;
+      transition: background-color 0.2s ease;
+    }
+
+    .pm-quick-nav a:hover {
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    .pm-quick-nav a.pm-privacy-link {
+      background: linear-gradient(135deg, #7e22ce 0%, #db2777 100%);
+      color: #ffffff;
+      padding: 4px 10px;
+    }
+
+    .pm-quick-nav a.pm-privacy-link:hover {
+      opacity: 0.92;
+    }
+
+    @media (max-width: 640px) {
+      .pm-quick-nav {
+        top: auto;
+        bottom: 14px;
+        right: 14px;
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="pm-quick-nav" aria-label="Quick links">
+    <a href="#/README">EN</a>
+    <a href="#/README.zh">中文</a>
+    <a class="pm-privacy-link" href="./posemuse_privacy_policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy / 隐私协议</a>
+  </nav>
+  <div id="app">正在加载文档...</div>
+  <script>
+    window.$docsify = {
+      name: 'PoseMuse',
+      repo: 'https://github.com/Hakim-Fan/posemuse',
+      auto2top: true,
+      homepage: 'README.md'
+    }
+  </script>
+  <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
+</body>
+</html>
