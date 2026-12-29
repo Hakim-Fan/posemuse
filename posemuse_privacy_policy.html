@@ -354,8 +354,8 @@
                                 sandbox;</li>
                             <li><b>AI Provider Configurations</b>: Third-party provider base URLs, selected or custom
                                 model IDs, generation parameters, and your private API keys;</li>
-                            <li><b>App Preferences</b>: Safe Mode (SFW) state, 18+ privacy blur preferences, theme
-                                mode, language selection, and local search history.</li>
+                            <li><b>App Preferences</b>: Photo portrait-consent state, locally hidden templates and report logs,
+                                theme mode, language selection, and local search history.</li>
                         </ul>
                         <p><b>Hardware-Backed Credential Storage</b>: Sensitive API keys are stored separately from
                             general preferences inside the local sandbox using platform-level secure storage primitives
@@ -372,7 +372,7 @@
                         <ul>
                             <li><b>本地图库与创作数据</b>：内置静态参考图库、本地收藏记录、三合一配方草稿、您从相册或相机导入的自定义参考图、生成的角色作品及版本演进树数据库；</li>
                             <li><b>AI 服务商配置</b>：您自行填写的接口 Base URL、模型 ID、生成参数及私有 API Key；</li>
-                            <li><b>应用偏好设置</b>：安全模式（SFW）开关、18+ 隐私遮罩设置、界面语言、主题模式与本地最近搜索词。</li>
+                            <li><b>应用偏好设置</b>：上传人像授权确认状态、本地隐藏模板与举报记录、界面语言、主题模式与本地最近搜索词。</li>
                         </ul>
                         <p><b>系统级凭据加密保障</b>：对于私有 API Key 等敏感凭据，本应用采用系统级安全存储设施（如 iOS Keychain、Android KeyStore /
                             EncryptedSharedPreferences）在本地应用沙箱内加密保存，不与普通偏好混存，杜绝明文外泄风险。</p>
@@ -476,11 +476,11 @@
 
             <hr class="divider">
 
-            <!-- 5. Acceptable Use, Likeness Rights & Built-in Assets -->
+            <!-- 5. Acceptable Use & Likeness Rights -->
             <div class="section">
                 <div class="lang-en-content">
                     <div class="bilingual-block">
-                        <h3><span class="num">5</span>User Responsibilities, Likeness Rights & Asset Licenses</h3>
+                        <h3><span class="num">5</span>User Responsibilities &amp; Likeness Rights</h3>
                         <ul>
                             <li><b>Lawful & Authorized Creation</b>: This App is intended strictly for personal study
                                 and lawful artistic creation. You must not use the App to generate, distribute, or
@@ -488,23 +488,16 @@
                                 real-person portraits without explicit authorization for face-swapping or deepfakes;</li>
                             <li><b>Credential & Local Backup Autonomy</b>: Because the App operates completely offline
                                 without cloud sync, we do not store backups of your API keys or generated artworks. Please
-                                safeguard your device and back up important creations independently;</li>
-                            <li><b>Built-in Reference Library Licenses</b>: Bundled pose, costume, and portrait
-                                references originate from original creators including ギア (<code>@giaaibusi</code>,
-                                portraits under CC0 1.0), たき AI (<code>@taki_auto</code>) CharaDB (strictly
-                                prohibited for real-person, minor use, or raw image redistribution), and wquguru / Shisei
-                                (CC0). Packaging or reselling raw bundled assets for commercial redistribution is
-                                strictly prohibited.</li>
+                                safeguard your device and back up important creations independently.</li>
                         </ul>
                     </div>
                 </div>
                 <div class="lang-zh-content">
                     <div class="bilingual-block">
-                        <h3><span class="num">五</span>合规使用规范、肖像权与素材版权说明</h3>
+                        <h3><span class="num">五</span>合规使用规范与肖像权保护</h3>
                         <ul>
                             <li><b>合法创作与肖像权保护</b>：本应用仅供个人学习与合法艺术创作使用。严禁利用本工具制作或传播任何违法违规、暴力或侵害他人权益的内容；严禁未经他人明确授权上传真实人物照片进行换脸或深伪（Deepfake）合成，使用者对其生成与传播行为承担全部法律责任；</li>
-                            <li><b>凭据保管与本地备份</b>：鉴于本应用纯本地运行、无云端同步服务器，我们不维护您的 API Key 或作品云端备份。请妥善保管设备并自行做好重要作品与配置备份；</li>
-                            <li><b>内置图库版权边界</b>：内置姿势、服装与人像参考素材源自原作者 ギア（<code>@giaaibusi</code>，人像库遵循 CC0 1.0 协议）、たき AI（<code>@taki_auto</code>）CharaDB（禁止用于真人、未成年人用途及原图再分发）以及 wquguru / Shisei（CC0，仅作造型参考）。严禁将本图库原始图片打包转售或付费分发。</li>
+                            <li><b>凭据保管与本地备份</b>：鉴于本应用纯本地运行、无云端同步服务器，我们不维护您的 API Key 或作品云端备份。请妥善保管设备并自行做好重要作品与配置备份。</li>
                         </ul>
                     </div>
                 </div>
@@ -512,24 +505,28 @@
 
             <hr class="divider">
 
-            <!-- 6. Protection of Minors & 18+ Safeguards -->
+            <!-- 6. Content Safety, Real-Person Protection & Private Local Workspace -->
             <div class="section">
                 <div class="lang-en-content">
                     <div class="bilingual-block">
-                        <h3><span class="num">6</span>Protection of Minors & 18+ Content Safeguards</h3>
-                        <p>Some built-in reference categories include adult-oriented artistic 3D mannequin poses and
-                            lingerie/sensual outfit references. Accordingly, the App enables <b>Safe Mode (SFW)</b> by
-                            default to hide all 18+ categories and requires explicit age-gate confirmation before
-                            unlocking. Restricted items also display frosted privacy blur overlays unless explicitly
-                            configured otherwise. Individuals under the age of 18 are strictly prohibited from disabling
-                            Safe Mode or accessing 18+ categories.</p>
+                        <h3><span class="num">6</span>Content Safety, Real-Person Protection &amp; Private Local Workspace</h3>
+                        <p>PoseMuse is strictly designed for lawful, compliant artistic and fashion character creation. All
+                            built-in reference assets are curated offline templates without sexually explicit or intimate
+                            contact content, and all built-in portraits are synthetic AI-generated virtual personas
+                            rather than real individuals. Before generation, the App applies on-device text filtering
+                            (blocking sexually explicit, nudity/undressing, minor-unsafe, non-consensual deepfake, graphic
+                            violence, and harassment requests) and on-device safety screening plus face detection for
+                            user-uploaded photos (requiring explicit portrait consent confirmation before using real-person
+                            photos), while retaining third-party AI providers' default safety guardrails. Users can report
+                            any generated work or template at any time for immediate local removal or hiding. PoseMuse has
+                            no user accounts, social feed, or public gallery; all creations stay strictly private on your
+                            device and can never be viewed by other users.</p>
                     </div>
                 </div>
                 <div class="lang-zh-content">
                     <div class="bilingual-block">
-                        <h3><span class="num">六</span>未成年人保护与 18+ 内容分级门禁</h3>
-                        <p>本应用图库包含部分成人向艺术 3D 素体动作与内衣/性感穿搭参考分类。为此，本应用默认开启<b>「安全模式 (SFW)」</b>隐藏全部 18+
-                            内容，并在解锁前设置强制年龄确认与免责提示；解锁后受限卡片亦默认启用毛玻璃隐私遮罩。未满 18 周岁的未成年人严禁关闭安全模式或浏览上述敏感分类。</p>
+                        <h3><span class="num">六</span>内容安全防护、真人肖像保护与本地私密空间</h3>
+                        <p>姿颜社仅面向合法合规的艺术插画与角色穿搭创作。内置参考图库已全部完成人工合规审查（不含色情露骨或亲密接触模板），内置人像模板均为 AI 合成的虚拟角色，非现实自然人。在发起生成前，应用会对自定义提示词、改图要求及用户主动上传的照片执行端侧安全过滤与人脸检测（上传含人脸照片须完成肖像权与本人授权承诺确认），同时保留第三方 AI 厂商的默认安全护栏。用户可随时对生成作品或模板发起举报，提交后立即从本机删除或隐藏。本应用无账号社区与公开广场，所有生成作品仅保存于用户本地设备，其他用户绝对无法查看。</p>
                     </div>
                 </div>
             </div>
