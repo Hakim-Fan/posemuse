@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-7E22CE?logo=apple&logoColor=white" alt="Platform">
   <img src="https://img.shields.io/badge/Data%20Privacy-Zero%20Telemetry-blue" alt="Privacy">
-  <img src="https://img.shields.io/badge/Local%20Library-6%2C162%2B%20Assets-DB2777" alt="Library">
+  <img src="https://img.shields.io/badge/Local%20Library-5%2C176%20Assets-DB2777" alt="Library">
   <img src="https://img.shields.io/badge/AI-BYOK%20Multi--Provider-orange" alt="AI BYOK">
 </p>
 
@@ -37,8 +37,8 @@ Creators, illustrators, and AI character designers often need an immediate, cohe
 
 ## ✨ Key Highlights
 
-### 🖼️ 6,162+ Offline Character Reference Library
-- **Three Curated Libraries**: **1,499** portrait & hairstyle references, **3,224** outfit sets (realistic fashion, anime, CharaDB, and Shisei Chinese historical costumes), and **1,439** pose items/groups.
+### 🖼️ 5,176 Curated Offline Reference Library
+- **Three Curated Libraries**: **1,498** synthetic AI-generated portrait & hairstyle references (non-existent virtual personas), **2,643** outfit sets (realistic seasonal fashion, formal party wear, anime styles, and Chinese historical costumes), and **1,035** pose images (384 groups).
 - **Multi-Angle & Depth Support**: Seamlessly switch between up to 5 pose angles, 3D mannequin vs. Depth Map views, and multi-view outfit angles right from the gallery or studio.
 - **Instant Masonry Discovery**: Full-bleed dark-mode waterfall cards with one-tap slot picking, favorites, and fast local keyword filtering.
 
@@ -51,9 +51,17 @@ Creators, illustrators, and AI character designers often need an immediate, cohe
 - **Branch & Iterate**: Spawn new variations from any generated work (changing pose, outfit, or style) while keeping parent-child diff tags automatically recorded.
 - **Interactive Tree & Comparison**: Inspect the full evolution graph, switch sibling nodes, and verify differences with slider or side-by-side comparison views.
 
-### 🔒 Zero Telemetry & Content Safeguards
-- **Hardware-Backed Key Storage**: API keys are stored locally using platform secure storage (iOS Keychain / Android EncryptedSharedPreferences & KeyStore); preferences, favorites, and generation history stay strictly on your device.
-- **SFW Safe Mode & 18+ Privacy Blur**: Safe Mode (SFW) is enabled by default to hide sensitive categories, backed by an explicit 18+ age-gate notice and frosted-glass privacy blur overlays (`PrivacyBlurOverlay`) with long-press quick preview.
+### 🔒 Zero Telemetry, On-Device Content Safety & Private Workspace
+- **Strictly Private Local Workspace**: No user accounts, public gallery, or user-to-user feed. All generated artworks remain strictly inside your local device sandbox (and optional private encrypted iCloud backup) and can never be viewed by other users.
+- **On-Device Content Filtering & Real-Person Safeguards**: Custom prompts, refinement notes, and user-uploaded photos undergo on-device text/image safety screening before generation. Uploaded photos containing a detected face require explicit portrait consent confirmation (confirming adult subject & permission), while upstream AI providers' default safety guardrails remain fully enabled.
+- **In-App Reporting & Instant Action**: Any generated work or built-in template can be reported in-app with immediate local deletion or hiding and a confirmation ticket ID.
+- **Hardware-Backed Key Storage**: API keys are stored locally using platform secure storage (iOS Keychain / Android EncryptedSharedPreferences & KeyStore).
+
+### 💎 In-App Purchases (One-Time Non-Consumable Unlocks)
+- **Free Tier**: Includes 2,169 foundational portrait, outfit (including all 57 Chinese historical outfits), and pose references plus full BYOK studio and version tree features.
+- **Custom Photo Upload** (`pose_muse_custom_upload`): Unlocks custom reference imports from photo library, camera, or HTTPS URLs.
+- **Curated Style Pack** (`pose_muse_pack_low`): Unlocks 1,546 expanded fashion & pose references and includes Custom Photo Upload.
+- **Advanced Artistic Pack** (`pose_muse_pack_medium`): Unlocks all 1,461 advanced glamour fashion, formal wear, and artistic figure pose references and includes all lower tiers. Exact regional pricing is displayed live via the App Store.
 
 ### 🌙 Smoked Glass UI & Bilingual Experience
 - **Dark-First Smoked Glass Aesthetic**: Velvet black surfaces (`#07070A`) layered with smoked glass cards and restrained aurora violet-rose accents.
@@ -95,13 +103,8 @@ If you want new style presets, provider protocol options, or workflow improvemen
 </details>
 
 <details>
-<summary><strong>Q3: How do Safe Mode (SFW) and 18+ Privacy Blur work?</strong></summary>
-<p>Safe Mode (SFW) is enabled by default to hide 18+ pose and costume categories. After confirming the 18+ age-gate disclaimer in System Settings, restricted cards still default to a frosted privacy blur overlay (press and hold to peek), or you can toggle direct display in System Settings.</p>
-</details>
-
-<details>
-<summary><strong>Q4: What are the data sources and license terms of the built-in references?</strong></summary>
-<p>Built-in portrait, pose, and realistic/anime costume assets originate from public shares by ギア (<code>@giaaibusi</code>, portraits under CC0 1.0), 440 anime outfits from たき AI (<code>@taki_auto</code>) CharaDB (no real-person/minor use or redistribution), and 57 historical Chinese outfits from wquguru / Shisei (CC0). Commercial reselling or redistribution of raw bundled assets is strictly prohibited.</p>
+<summary><strong>Q3: How does PoseMuse ensure content safety and protect real individuals?</strong></summary>
+<p>All built-in templates are curated offline assets free of sexually explicit or intimate contact content, and all built-in portraits are synthetic AI-generated virtual personas. Before generation, custom prompts, refinement notes, and user-uploaded photos are screened on-device; uploaded photos with detected faces require explicit portrait consent confirmation, while third-party AI providers' default safety filters remain enabled. Creations are strictly private on-device and cannot be viewed by other users, and any image or template can be reported and immediately hidden/deleted.</p>
 </details>
 
 ---
